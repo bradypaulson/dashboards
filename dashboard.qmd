@@ -54,14 +54,13 @@ list(
 ## Row {.tabset height="47%"}
 
 ```{r}
-#| title: "1. Basic line chart"
+#| title: "1. Monthly Box Chart"
 
 plot_ly(
-  annual_df,
-  x = ~Year,
+  monthly_df,
+  x = ~Month,
   y = ~Anomaly,
-  type = "scatter",
-  mode = "lines"
+  type = "box"
 ) |>
   layout(
     title = "Global Temperature Anomalies Over Time",
@@ -70,7 +69,7 @@ plot_ly(
 ```
 
 ```{r}
-#| title: "2. Styled line chart"
+#| title: "2. Annual line chart"
 
 plot_ly(
   annual_df,
