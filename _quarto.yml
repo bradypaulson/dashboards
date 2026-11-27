@@ -1,21 +1,22 @@
 project:
   type: website
   output-dir: docs
+
+
 website:
-  title: "Candy Rush"
+  title: "Global Temperature Trends"
   navbar:
     left:
-      - href: candy.qmd
-        text: Candy Data
-      - sugarrush.qmd
+      - href: index.qmd
+        text: Home
+      - href: dashboard.qmd
+        text: Dashboard
+    right:
+      - icon: github
+        href: https://github.com/bradypaulson/final2026
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: cosmo
     css: styles.css
-    toc: true
-
-editor: visual
 
