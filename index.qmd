@@ -24,6 +24,7 @@ The [**Dashboard**](dashboard.qmd) includes:
 
 NASA Goddard Institute for Space Studies, [GISS Surface Temperature Analysis](https://data.giss.nasa.gov/gistemp/). The data is downloaded each time the site is rendered, so rebuilding the site picks up NASA's latest update.
 
-::: callout-note
-The current year is incomplete, so it has no annual (J–D) value. It is left out of the annual charts but appears in the monthly animation.
-:::
+**Note**
+
+The current year is incomplete, so it has no annual (J–D) value. It is left
+out of the annual charts but appears in the monthly animation.

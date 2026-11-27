@@ -1,17 +1,31 @@
 [
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "dashboards",
+    "title": "Global Temperature Trends",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "This site visualizes how global surface temperatures have changed since 1880, using the NASA GISS Surface Temperature Analysis (GISTEMP v4).\nValues are temperature anomalies: how much warmer or cooler a period was compared with the 1951–1980 average, in degrees Celsius."
+  },
+  {
+    "objectID": "index.html#about-this-site",
+    "href": "index.html#about-this-site",
+    "title": "Global Temperature Trends",
+    "section": "",
+    "text": "This site visualizes how global surface temperatures have changed since 1880, using the NASA GISS Surface Temperature Analysis (GISTEMP v4).\nValues are temperature anomalies: how much warmer or cooler a period was compared with the 1951–1980 average, in degrees Celsius."
+  },
+  {
+    "objectID": "index.html#whats-inside",
+    "href": "index.html#whats-inside",
+    "title": "Global Temperature Trends",
+    "section": "What’s inside",
+    "text": "What’s inside\nThe Dashboard includes:\n\nSummary numbers: latest full year and warmest year on record\nThree line charts of the annual anomaly\n\na basic line chart\na styled line chart\nthe annual values with a 5-year rolling average\n\nAn animated chart of monthly anomalies, year by year"
+  },
+  {
+    "objectID": "index.html#data-source",
+    "href": "index.html#data-source",
+    "title": "Global Temperature Trends",
+    "section": "Data source",
+    "text": "Data source\nNASA Goddard Institute for Space Studies, GISS Surface Temperature Analysis. The data is downloaded each time the site is rendered, so rebuilding the site picks up NASA’s latest update.\nNote\nThe current year is incomplete, so it has no annual (J–D) value. It is left out of the annual charts but appears in the monthly animation."
   },
   {
     "objectID": "sugarrush.html",
@@ -19,41 +33,6 @@
     "title": "Sugar Rush",
     "section": "",
     "text": "Most Sugary Candy\nReese's stuffed with pieces\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLeast Sugary Candy\nOne dime"
-  },
-  {
-    "objectID": "candy.html",
-    "href": "candy.html",
-    "title": "Candy",
-    "section": "",
-    "text": "list( \n  icon = \"basket\",\n  color = \"warning\",\n  value = nrow(candy))\n\n$icon\n[1] \"basket\"\n\n$color\n[1] \"warning\"\n\n$value\n[1] 85\n\n\n\nlist( \n  icon = \"heart-fill\",\n  color = \"secondary\",\n  value =  sum(candy$type == \"fruity\"))\n\n$icon\n[1] \"heart-fill\"\n\n$color\n[1] \"secondary\"\n\n$value\n[1] 37"
-  },
-  {
-    "objectID": "candy.html#row-1",
-    "href": "candy.html#row-1",
-    "title": "Candy",
-    "section": "",
-    "text": "list( \n  icon = \"basket\",\n  color = \"warning\",\n  value = nrow(candy))\n\n$icon\n[1] \"basket\"\n\n$color\n[1] \"warning\"\n\n$value\n[1] 85\n\n\n\nlist( \n  icon = \"heart-fill\",\n  color = \"secondary\",\n  value =  sum(candy$type == \"fruity\"))\n\n$icon\n[1] \"heart-fill\"\n\n$color\n[1] \"secondary\"\n\n$value\n[1] 37"
-  },
-  {
-    "objectID": "candy.html#row-2",
-    "href": "candy.html#row-2",
-    "title": "Candy",
-    "section": "Row 2",
-    "text": "Row 2"
-  },
-  {
-    "objectID": "sugarrush.html#row-1",
-    "href": "sugarrush.html#row-1",
-    "title": "Sugar Rush",
-    "section": "",
-    "text": "Most Sugary Candy\nOne dime\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLeast Sugary Candy\nOne dime"
-  },
-  {
-    "objectID": "sugarrush.html#row-2",
-    "href": "sugarrush.html#row-2",
-    "title": "Sugar Rush",
-    "section": "Row 2",
-    "text": "Row 2"
   },
   {
     "objectID": "sugarrush.html#most-and-least-sugary-candy",
